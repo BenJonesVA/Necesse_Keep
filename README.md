@@ -1,5 +1,11 @@
 # Necesse Server + Web UI
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Docker Compose](https://img.shields.io/badge/docker-compose-2496ED?logo=docker&logoColor=white)](docker-compose.yaml)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D18-339933?logo=node.js&logoColor=white)](ui/server/package.json)
+[![React](https://img.shields.io/badge/react-18-61DAFB?logo=react&logoColor=white)](ui/client/package.json)
+[![GitHub last commit](https://img.shields.io/github/last-commit/BenJonesVA/Necesse_Keep)](https://github.com/BenJonesVA/Necesse_Keep/commits/main)
+
 A self-hosted [Necesse](https://necessegame.com/) dedicated game server, plus a small password-protected web dashboard to manage it: start/stop the server, edit its settings (world, slots, password, port, MOTD, ...), watch who's online, kick/ban players, and browse logs and world saves — all without touching the command line after initial setup.
 
 ![Dashboard](docs/screenshots/dashboard.png)
