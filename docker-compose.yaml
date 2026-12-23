@@ -24,7 +24,7 @@ services:
 
   control:
     container_name: necesse-control
-    build: ./control
+    image: ghcr.io/benjonesva/necesse-keep-control:latest
     restart: always
     environment:
       NECESSE_CONTAINER_NAME: necesse-server
@@ -39,7 +39,7 @@ services:
 
   ui:
     container_name: necesse-ui
-    build: ./ui
+    image: ghcr.io/benjonesva/necesse-keep-ui:latest
     restart: always
     ports:
       - "${UI_PORT:-3000}:3000"

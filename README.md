@@ -64,10 +64,23 @@ Three containers, one `docker-compose.yaml`:
 
 3. **Start everything:**
    ```sh
-   docker compose up -d --build
+   docker compose up -d
    ```
+   This pulls prebuilt `control` and `ui` images (amd64 and arm64) from GitHub Container Registry; nothing is built locally.
 
 4. Open `http://<your-host>:3000` (default `UI_PORT=3000`) and log in.
+
+## Updating
+
+```sh
+git pull
+docker compose pull
+docker compose up -d
+```
+
+The [`publish-images`](.github/workflows/publish-images.yml) workflow publishes `ghcr.io/benjonesva/necesse-keep-control` and `ghcr.io/benjonesva/necesse-keep-ui` whenever `control/` or `ui/` changes on `main`. Each build is tagged `latest` and `sha-<commit>`.
+
+To run local changes before they are published, build over the `latest` tag, e.g. `docker build -t ghcr.io/benjonesva/necesse-keep-ui:latest ./ui`, then run `docker compose up -d`.
 
 ## Configuration
 
